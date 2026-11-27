@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "tabunganku",
+  "packageName": "com.tabunganku.kece",
+  "orientation": "portrait",
+  "permissions": [
+    "notification"
+  ]
 }
